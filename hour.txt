@@ -1,6 +1,3 @@
 four
-<<<<<<< HEAD
 69969696969696
-=======
-dmmmmmm
->>>>>>> development
+
